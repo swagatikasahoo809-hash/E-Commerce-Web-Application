@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Commerce Store</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <h2>E-Commerce Store</h2>
+    <ul>
+      <li>Home</li>
+      <li>Products</li>
+      <li>About</li>
+      <li>Contact</li>
+    </ul>
+  </nav>
+
+  <div class="heading">
+    <h1>E-Commerce Store</h1>
+    <p>Shop the best products at amazing prices!</p>
+  </div>
+
+  <div class="products">
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400" alt="">
+      <h3>Headphones</h3>
+      <p>₹999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=400" alt="">
+      <h3>Smart Watch</h3>
+      <p>₹1999</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1601593346740-925612772716?w=400" alt="">
+      <h3>Mobile Cover</h3>
+      <p>₹299</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1589003077984-894e133dabab?w=400" alt="">
+      <h3>Bluetooth Speaker</h3>
+      <p>₹1499</p>
+      <button onclick="addToCart()">Add to Cart</button>
+    </div>
+
+  </div>
+
+  <div class="cart-box">
+    <h2>Cart Items: <span id="cart">0</span></h2>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
